@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../../PlatformIO/Projects/rpi_adsb_request_test"
+		},
+		{
+			"name": "esp32 test",
+			"path": "."
+		},
+		{
+			"name": "Flight wall",
+			"path": "../../../PlatformIO/Projects/Flight wall"
+		}
+	],
+	"settings": {}
+}
